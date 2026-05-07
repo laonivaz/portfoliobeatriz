@@ -1,0 +1,206 @@
+
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #76A4C9;
+}
+
+
+
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: #2D6C9E;
+    padding: 15px;
+}
+
+header a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+
+h2{
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+
+
+
+.sobre{
+    background-color: rgb(255, 255, 255);
+
+    margin: 30px;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+
+
+.minhaFoto{
+    width: 250px;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+
+
+.sobre p{
+    font-size: 18px;
+
+    line-height: 1.6;
+}
+
+
+
+.jornada{
+    background-color: white;
+
+    margin: 30px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.jornada p{
+    font-size: 18px;
+}
+
+
+
+.projetos{
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin: 30px;
+}
+
+.projetos div{
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    width: 220px;
+
+    text-align: center;
+}
+
+
+
+.galeria{
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    margin: 30px;
+}
+
+
+.certificado{
+    background-color: white;
+
+    width: 260px;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    text-align: center;
+}
+
+
+
+.certificado img{
+    width: 100%;
+
+    height: 180px;
+
+    object-fit: cover;
+}
+
+
+
+.certificado p{
+    padding: 10px;
+
+    font-size: 16px;
+}
+
+
+
+footer{
+    background-color: #B0C1C9;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 30px;
+}
+
+footer a{
+    color: #003049;
+
+    text-decoration: none;
+}
+
+
+.fotoExtra{
+    text-align: center;
+
+    margin: 40px;
+}
+
+.fotoDia{
+    background-color: white;
+
+    width: 320px;
+
+    margin: auto;
+
+    padding: 20px;
+
+    border-radius: 15px;
+}
+
+.fotoDia img{
+    width: 100%;
+
+    border-radius: 15px;
+}
+
+.fotoDia p{
+    margin-top: 10px;
+
+    font-size: 16px;
+}
